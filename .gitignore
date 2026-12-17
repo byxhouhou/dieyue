@@ -1,0 +1,20 @@
+# Local downloads and transfer metadata
+/dl/
+/input/
+/[A-M].txt
+/T.txt
+
+# Intermediate exports and spot checks
+/cut.mp4
+/draft.mp4
+/test.wav
+/shot*.jpg
+
+# Local tools and caches
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+Thumbs.db
+.DS_Store
